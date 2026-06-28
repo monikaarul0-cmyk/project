@@ -1,0 +1,759 @@
+/* =======================================
+   Forever Starts With You 🤍
+   style.css - Part 1
+======================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:"Times New Roman",serif;
+
+    background:linear-gradient(180deg,#02040a,#07111f,#0d1f33,#000);
+
+    color:#fff;
+
+    overflow-x:hidden;
+
+}
+
+/* ========================= */
+/* Moon */
+/* ========================= */
+
+.moon{
+
+    position:fixed;
+
+    top:50px;
+
+    right:80px;
+
+    width:170px;
+
+    height:170px;
+
+    border-radius:50%;
+
+    background:white;
+
+    box-shadow:
+    0 0 40px white,
+    0 0 80px rgba(255,255,255,.7),
+    0 0 150px rgba(255,255,255,.5);
+
+    z-index:-2;
+
+}
+
+/* ========================= */
+/* Stars */
+/* ========================= */
+
+.stars{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    left:0;
+
+    top:0;
+
+    background:
+    radial-gradient(white 1px,transparent 1px),
+    radial-gradient(white 1px,transparent 1px);
+
+    background-size:80px 80px,120px 120px;
+
+    opacity:.45;
+
+    z-index:-3;
+
+}
+
+/* ========================= */
+/* Evil Eye */
+/* ========================= */
+
+.evil-eye{
+
+    position:fixed;
+
+    top:25px;
+
+    left:25px;
+
+    font-size:38px;
+
+    z-index:1000;
+
+}
+
+/* ========================= */
+/* Glass Card */
+/* ========================= */
+
+.glass-card{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:auto;
+
+    margin-top:80px;
+
+    padding:50px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:35px;
+
+    text-align:center;
+
+    box-shadow:0 0 40px rgba(255,255,255,.08);
+
+}
+
+/* ========================= */
+/* Home */
+/* ========================= */
+
+.home{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* ========================= */
+/* Egg */
+/* ========================= */
+
+.egg-container{
+
+    margin-bottom:35px;
+
+}
+
+.egg{
+
+    font-size:150px;
+
+    animation:bounce 2s infinite;
+
+}
+
+.chick{
+
+    display:none;
+
+    font-size:140px;
+
+    animation:pop .8s;
+
+}
+
+/* ========================= */
+/* Romantic Heading */
+/* ========================= */
+
+.title{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:72px;
+
+    color:white;
+
+    text-shadow:
+    0 0 20px white,
+    0 0 50px rgba(255,255,255,.6);
+
+    margin-bottom:18px;
+
+}
+
+.subtitle{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:48px;
+
+    margin-bottom:12px;
+
+}
+
+.forever{
+
+    font-size:28px;
+
+    margin-bottom:25px;
+
+}
+
+.quote{
+
+    font-size:25px;
+
+    line-height:1.8;
+
+    margin-bottom:20px;
+
+}
+
+.quote2{
+
+    font-size:22px;
+
+    line-height:2;
+
+}
+/* =======================================
+   style.css - Part 2
+======================================= */
+
+/* ========================= */
+/* Buttons */
+/* ========================= */
+
+button{
+
+    margin-top:35px;
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:20px;
+
+    font-family:"Times New Roman",serif;
+
+    cursor:pointer;
+
+    color:#111;
+
+    background:white;
+
+    transition:.4s;
+
+    box-shadow:0 0 20px rgba(255,255,255,.3);
+
+}
+
+button:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    box-shadow:0 0 35px rgba(255,255,255,.7);
+
+}
+
+/* ========================= */
+/* Envelope */
+/* ========================= */
+
+.envelope-page{
+
+    display:none;
+
+    min-height:100vh;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.envelope{
+
+    width:260px;
+
+    height:180px;
+
+    margin:40px auto;
+
+    background:#fff;
+
+    position:relative;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+}
+
+.cover{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:#e8e8e8;
+
+    clip-path:polygon(0 0,100% 0,50% 55%);
+
+}
+
+.letter{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+}
+
+/* ========================= */
+/* Love Letter */
+/* ========================= */
+
+.letter-page{
+
+    display:none;
+
+    padding:80px 20px;
+
+}
+
+.letter-card{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:50px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+}
+
+.letter-card h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:65px;
+
+    margin-bottom:30px;
+
+    text-align:center;
+
+}
+
+.letter-card h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:55px;
+
+    text-align:center;
+
+    margin-top:40px;
+
+}
+
+.letter-card p{
+
+    font-size:24px;
+
+    line-height:2.2;
+
+    margin-top:22px;
+
+    text-align:center;
+
+}
+
+/* ========================= */
+/* Gallery */
+/* ========================= */
+
+.gallery-page{
+
+    display:none;
+
+    padding:70px 30px;
+
+}
+
+.gallery-page h1{
+
+    text-align:center;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:65px;
+
+    margin-bottom:40px;
+
+}
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:25px;
+
+}
+
+.photo{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    border:2px solid rgba(255,255,255,.25);
+
+    box-shadow:0 0 20px rgba(255,255,255,.15);
+
+}
+
+.photo img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.photo:hover img{
+
+    transform:scale(1.08);
+
+}
+/* =======================================
+   style.css - Part 3
+======================================= */
+
+/* ========================= */
+/* Timer */
+/* ========================= */
+
+.timer-page,
+.reason-page,
+.dream-page,
+.final-page{
+
+    display:none;
+
+    min-height:100vh;
+
+    padding:80px 20px;
+
+}
+
+.timer-page h1,
+.reason-page h1,
+.dream-page h1,
+.final-page h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:65px;
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.timer{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:35px;
+
+}
+
+.box{
+
+    width:150px;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.18);
+
+    text-align:center;
+
+}
+
+.box h2{
+
+    font-size:42px;
+
+}
+
+.box p{
+
+    margin-top:10px;
+
+    font-size:20px;
+
+}
+
+/* ========================= */
+/* Reasons */
+/* ========================= */
+
+.reasons{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:30px auto;
+
+    max-width:700px;
+
+}
+
+.reasons li{
+
+    font-size:24px;
+
+    margin:18px 0;
+
+    line-height:1.8;
+
+}
+
+/* ========================= */
+/* Dream */
+/* ========================= */
+
+.dream-page p,
+.final-page p{
+
+    font-size:24px;
+
+    line-height:2;
+
+    text-align:center;
+
+    margin-top:18px;
+
+}
+
+.final-page h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:50px;
+
+    margin:25px 0;
+
+}
+
+.ending{
+
+    margin-top:40px;
+
+    font-size:28px;
+
+}
+
+/* ========================= */
+/* Floating Hearts */
+/* ========================= */
+
+.floating-hearts::before{
+
+    content:"🤍 🤍 🤍 🤍 🤍";
+
+    position:fixed;
+
+    width:100%;
+
+    top:0;
+
+    left:0;
+
+    font-size:28px;
+
+    animation:floatHearts 12s linear infinite;
+
+    opacity:.4;
+
+}
+
+/* ========================= */
+/* Animations */
+/* ========================= */
+
+@keyframes bounce{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+}
+
+@keyframes pop{
+
+0%{
+
+transform:scale(.3);
+
+opacity:0;
+
+}
+
+100%{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+@keyframes floatHearts{
+
+0%{
+
+transform:translateY(100vh);
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+}
+
+}
+
+/* ========================= */
+/* Mobile Responsive */
+/* ========================= */
+
+@media(max-width:768px){
+
+.title{
+
+font-size:48px;
+
+}
+
+.subtitle{
+
+font-size:34px;
+
+}
+
+.letter-card h1,
+.gallery-page h1,
+.timer-page h1,
+.reason-page h1,
+.dream-page h1,
+.final-page h1{
+
+font-size:42px;
+
+}
+
+.letter-card{
+
+padding:30px;
+
+}
+
+.letter-card p,
+.quote,
+.quote2{
+
+font-size:20px;
+
+}
+
+.box{
+
+width:120px;
+
+}
+
+.photo img{
+
+height:240px;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+}
+
+/* =======================================
+      End of style.css 🤍
+======================================= */
